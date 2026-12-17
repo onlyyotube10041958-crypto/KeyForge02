@@ -1,0 +1,19 @@
+body {
+    background-color: royalblue;
+    color: white;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#result {
+    font-size: 30px;
+    min-height: 36px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
